@@ -1,0 +1,39 @@
+name: splitx
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.5.5
+  image_picker: ^1.1.2
+  retrofit: ^4.9.0
+  dio: ^5.9.0
+  logger: ^2.6.0
+  json_annotation: ^4.9.0
+  url_launcher: ^6.3.2
+  pdf: ^3.11.3
+  image: ^4.10.1
+  printing: ^5.13.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  retrofit_generator: ^10.0.1
+  build_runner: ^2.6.0
+  json_serializable: ^6.10.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
